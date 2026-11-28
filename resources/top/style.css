@@ -314,18 +314,46 @@ article p {
   gap: 0.5rem;
 }
 
-.card-title-link {
+.card-clickable {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pico-primary) 55%, transparent), var(--pico-card-box-shadow);
+}
+
+.card-clickable:has(.card-stretched-link:focus-visible) {
+  outline: 2px solid var(--pico-primary);
+  outline-offset: 2px;
+}
+
+.card-stretched-link {
   text-decoration: none;
 }
 
-.card-title-link:hover strong {
-  text-decoration: underline;
+.card-stretched-link:focus-visible {
+  outline: none;
+}
+
+.card-stretched-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
 
 .card-action {
   margin-bottom: 0;
   font-size: 0.88rem;
   font-weight: 600;
+  color: var(--pico-primary);
+}
+
+.card-clickable:hover .card-action {
+  text-decoration: underline;
 }
 
 .card-icon {
