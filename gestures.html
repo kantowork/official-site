@@ -458,9 +458,6 @@
             <li>下部の「セキュリティ」欄に表示されている「<code>“KANTO WORK Gestures”は使用がブロックされました</code>」の横にある <strong>「このまま開く」</strong> をクリックし、パスワードまたは Touch ID で認証します。</li>
             <li>再度確認ダイアログが表示されたら <strong>「このまま開く」</strong> をクリックして起動します。</li>
           </ol>
-          <p>
-            ※ macOS 14（Sonoma）以前では、アプリを右クリック（Control + クリック）して「開く」からも許可できます。開発者・上級者向けには、ターミナルで <code>xattr -dr com.apple.quarantine "/Applications/KANTO WORK Gestures.app"</code> を実行して検疫属性を解除する方法もあります。
-          </p>
         </div>
       </article>
     </section>
@@ -496,7 +493,7 @@
 
       <details class="faq-item">
         <summary>「マルウェアが含まれていないことをAppleが検証できませんでした」と表示されて起動できません。</summary>
-        <p>現在アドホック署名版（未公証）として配布しているため、macOS Sequoia（15）以降では初回起動時に Gatekeeper の警告が表示されます。警告ダイアログで「完了」を押したあと、<strong>システム設定 &gt; プライバシーとセキュリティ</strong> 下部の「このまま開く」から許可してください。詳しい手順は上の<a href="#gatekeeper-guide">初回起動時の案内</a>（またはターミナルの <code>xattr -dr com.apple.quarantine "/Applications/KANTO WORK Gestures.app"</code>）をご参照ください。</p>
+        <p>現在アドホック署名版（未公証）として配布しているため、macOS Sequoia（15）以降では初回起動時に Gatekeeper の警告が表示されます。警告ダイアログで「完了」を押したあと、<strong>システム設定 &gt; プライバシーとセキュリティ</strong> 下部の「このまま開く」から許可してください。詳しい手順は上の<a href="#gatekeeper-guide">初回起動時の案内</a>をご参照ください。</p>
       </details>
 
       <details class="faq-item">

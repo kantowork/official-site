@@ -458,9 +458,6 @@
             <li>Scroll down to the <strong>Security</strong> section, click <strong>Open Anyway</strong> next to “<code>KANTO WORK Gestures</code> was blocked to protect your Mac”, and authenticate with your password or Touch ID.</li>
             <li>When the confirmation dialog appears again, click <strong>Open Anyway</strong> to launch the app.</li>
           </ol>
-          <p>
-            Note: On macOS 14 (Sonoma) or earlier, you can also right-click (Control + click) the app and choose “Open”. Advanced users or developers can alternatively remove the quarantine attribute in Terminal by running <code>xattr -dr com.apple.quarantine "/Applications/KANTO WORK Gestures.app"</code>.
-          </p>
         </div>
       </article>
     </section>
@@ -496,7 +493,7 @@
 
       <details class="faq-item">
         <summary>I see “Apple could not verify ‘KANTO WORK Gestures’ is free of malware…” and cannot open the app.</summary>
-        <p>Because the current build uses ad-hoc signing (not notarized), macOS Sequoia (15) and later display a Gatekeeper warning on first launch. Click <strong>Done</strong> on the dialog, then open <strong>System Settings &gt; Privacy &amp; Security</strong> and click <strong>Open Anyway</strong> at the bottom. See the <a href="#gatekeeper-guide">first-launch guide above</a> for full steps (or run <code>xattr -dr com.apple.quarantine "/Applications/KANTO WORK Gestures.app"</code> in Terminal).</p>
+        <p>Because the current build uses ad-hoc signing (not notarized), macOS Sequoia (15) and later display a Gatekeeper warning on first launch. Click <strong>Done</strong> on the dialog, then open <strong>System Settings &gt; Privacy &amp; Security</strong> and click <strong>Open Anyway</strong> at the bottom. See the <a href="#gatekeeper-guide">first-launch guide above</a> for full steps.</p>
       </details>
 
       <details class="faq-item">
