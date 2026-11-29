@@ -90,8 +90,14 @@
 
     .feature-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: 1fr;
       gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     .feature-grid article {
@@ -317,26 +323,6 @@
           </div>
           <p>
             Inspect finger counts, recognized gestures, and fired shortcuts live in the "Real-Time Test" tab. Fine-tune tap wait times and movement tolerances to match your feel.
-          </p>
-        </article>
-
-        <article>
-          <div class="feature-title">
-            <span class="feature-emoji">⚠️</span>
-            <strong>System Gesture Conflict Detection</strong>
-          </div>
-          <p>
-            Clearly flags gestures in the UI that may conflict with built-in macOS trackpad settings so you can customize comfortably without accidental triggers.
-          </p>
-        </article>
-
-        <article>
-          <div class="feature-title">
-            <span class="feature-emoji">🌍</span>
-            <strong>Menu Bar Resident &amp; Bilingual UI</strong>
-          </div>
-          <p>
-            Stays neatly in the top-right menu bar without occupying the Dock, with light/dark-mode adaptive icons and one-click switching between English and Japanese in Settings.
           </p>
         </article>
       </div>

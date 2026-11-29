@@ -90,8 +90,14 @@
 
     .feature-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: 1fr;
       gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     .feature-grid article {
@@ -317,26 +323,6 @@
           </div>
           <p>
             設定画面の「リアルタイムテスト」タブで指の本数・認識ジェスチャー・発火ショートカットを即座に確認可能。タップ待機時間や移動許容幅も細かく調整できます。
-          </p>
-        </article>
-
-        <article>
-          <div class="feature-title">
-            <span class="feature-emoji">⚠️</span>
-            <strong>macOS 標準ジェスチャーの競合検知</strong>
-          </div>
-          <p>
-            システム側のトラックパッド設定と競合する可能性があるジェスチャーを UI 上で明示。意図しない誤爆を避けながら快適にカスタマイズできます。
-          </p>
-        </article>
-
-        <article>
-          <div class="feature-title">
-            <span class="feature-emoji">🌍</span>
-            <strong>メニューバー常駐 &amp; 日英対応</strong>
-          </div>
-          <p>
-            Dock を占有せずメニューバー右上に静かに常駐。ライト／ダークモード対応アイコンを備え、設定画面から日本語と English をワンクリックで切り替えられます。
           </p>
         </article>
       </div>
